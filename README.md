@@ -1,2 +1,2 @@
 # powershell-lab
-PowerShell学習
+Azure管理用PowerShellの学習記録
