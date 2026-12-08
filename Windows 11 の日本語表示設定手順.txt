@@ -1,0 +1,27 @@
+1. 日本語が表示言語になっているか確認
+
+PowerShellで実行:
+
+Get-WinUILanguageOverride
+
+日本語なら ja-JP が表示されます。
+
+表示されない場合は:
+
+Set-WinUILanguageOverride -Language ja-JP
+2. システムロケールを日本に変更
+Set-WinSystemLocale ja-JP
+3. 地域設定を日本に変更
+Set-Culture ja-JP
+4. サインアウトではなく再起動
+
+Server OS はサインアウトだけでは反映されないことがあります。
+
+shutdown /r /t 0
+現状確認
+
+以下の結果を貼ってください。
+
+Get-WinUILanguageOverride
+Get-WinSystemLocale
+Get-Culture
