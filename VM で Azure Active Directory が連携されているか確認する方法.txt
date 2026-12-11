@@ -1,0 +1,7 @@
+dsregcmd /status
+
+の出力で
+
+AzureAdJoined : YES
+
+になっていること
